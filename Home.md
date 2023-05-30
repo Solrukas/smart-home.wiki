@@ -16,10 +16,10 @@ This wiki contains the following pages:
 [Migration Guide](https://github.com/JetBrains/Exposed/wiki/Migration-Guide)
 Currently supported database dialects are:
 
-PostgreSQL
-MySQL
-Oracle
-SQLite
-H2
-SQL Server
-MariaDB
+PostgreSQL  
+MySQL  
+Oracle  
+SQLite  
+H2  
+SQL Server  
+MariaDB  
