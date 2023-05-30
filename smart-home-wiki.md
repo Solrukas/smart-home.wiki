@@ -5,4 +5,4 @@
 아래 페이지들을 이용하여 프로젝트를 시행할 수 있습니다.
 
 [Introduction](https://github.com/Solrukas/smart-home)  
-[Getting Started](https://github.com/Solrukas/smart-home/server)
+[Getting Started](https://github.com/Solrukas/smart-home/tree/master/server)
